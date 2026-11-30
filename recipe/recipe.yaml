@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.5.0"
+  version: "0.8.0"
 
 package:
   name: rhapsody-py
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/r/rhapsody-py/rhapsody_py-${{ version }}.tar.gz
-  sha256: 229c217c64564aac0e206a64f138976ab9de3b33cc16c9d8b02d815be27f4c4b
+  sha256: dc9a2d07abed1665f6b009cac37a08e2722ba6d03d41d3b12088b66611f9c19f
 
 build:
   number: 0
